@@ -1,0 +1,576 @@
+{
+  "prereg": "prereg_v0.3.0_noise_observer.md",
+  "sigmas": [
+    0.0,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "seed_sets": {
+    "A": 25125000,
+    "B": 25125100
+  },
+  "n_per_arm": 64,
+  "tau_edi": 0.35,
+  "alpha": 0.5,
+  "budget": 0.1,
+  "results": {
+    "A": {
+      "0.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 0.9832,
+          "fixed16_est_output": 0.9832,
+          "denoised_edi": 0.0069,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0189,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 0.9832,
+          "fixed16_est_output": 0.9832,
+          "denoised_edi": 0.0069,
+          "mse_before": 0.0025,
+          "mse_after": 0.0008
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8169,
+          "mse_before": 2.2985,
+          "mse_after": 2.2985
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8169,
+          "mse_before": 2.2985,
+          "mse_after": 1.9634
+        }
+      },
+      "0.3": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.2999,
+          "reads": 2.0,
+          "est_output": 0.9312,
+          "fixed16_est_output": 0.9711,
+          "denoised_edi": 0.2694,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.032,
+          "sigma_est": 0.2999,
+          "reads": 2.0,
+          "est_output": 0.9312,
+          "fixed16_est_output": 0.9711,
+          "denoised_edi": 0.2694,
+          "mse_before": 0.0025,
+          "mse_after": 0.0019
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.2999,
+          "reads": 2.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.2985,
+          "mse_after": 2.2985
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.2999,
+          "reads": 2.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.2985,
+          "mse_after": 1.964
+        }
+      },
+      "0.6": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.09375,
+          "pass_rate": 0.90625,
+          "state_diff": 0.0,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 0.9185,
+          "fixed16_est_output": 0.9502,
+          "denoised_edi": 0.3251,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.09375,
+          "pass_rate": 0.90625,
+          "state_diff": 0.0319,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 0.9185,
+          "fixed16_est_output": 0.9502,
+          "denoised_edi": 0.3251,
+          "mse_before": 0.0025,
+          "mse_after": 0.0023
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.2985,
+          "mse_after": 2.2985
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.2985,
+          "mse_after": 1.9641
+        }
+      },
+      "1.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.125,
+          "pass_rate": 0.875,
+          "state_diff": 0.0,
+          "sigma_est": 0.9998,
+          "reads": 16.52,
+          "est_output": 0.92,
+          "fixed16_est_output": 0.9205,
+          "denoised_edi": 0.329,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.125,
+          "pass_rate": 0.875,
+          "state_diff": 0.031,
+          "sigma_est": 0.9998,
+          "reads": 16.52,
+          "est_output": 0.92,
+          "fixed16_est_output": 0.9205,
+          "denoised_edi": 0.329,
+          "mse_before": 0.0025,
+          "mse_after": 0.0024
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.9998,
+          "reads": 16.52,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.2985,
+          "mse_after": 2.2985
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.9998,
+          "reads": 16.52,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.2985,
+          "mse_after": 1.9642
+        }
+      },
+      "2.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.1875,
+          "pass_rate": 0.8125,
+          "state_diff": 0.0,
+          "sigma_est": 1.9996,
+          "reads": 63.91,
+          "est_output": 0.9196,
+          "fixed16_est_output": 0.8537,
+          "denoised_edi": 0.3365,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.1875,
+          "pass_rate": 0.8125,
+          "state_diff": 0.0291,
+          "sigma_est": 1.9996,
+          "reads": 63.91,
+          "est_output": 0.9196,
+          "fixed16_est_output": 0.8537,
+          "denoised_edi": 0.3365,
+          "mse_before": 0.0025,
+          "mse_after": 0.0024
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 1.9996,
+          "reads": 63.91,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.2985,
+          "mse_after": 2.2985
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 1.9996,
+          "reads": 63.91,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.2985,
+          "mse_after": 1.9642
+        }
+      }
+    },
+    "B": {
+      "0.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 0.9839,
+          "fixed16_est_output": 0.9839,
+          "denoised_edi": 0.0076,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0189,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 0.9839,
+          "fixed16_est_output": 0.9839,
+          "denoised_edi": 0.0076,
+          "mse_before": 0.0025,
+          "mse_after": 0.0008
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8169,
+          "mse_before": 2.3014,
+          "mse_after": 2.3014
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.0,
+          "reads": 1.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8169,
+          "mse_before": 2.3014,
+          "mse_after": 1.9659
+        }
+      },
+      "0.3": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.3,
+          "reads": 2.0,
+          "est_output": 0.932,
+          "fixed16_est_output": 0.9712,
+          "denoised_edi": 0.2701,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 1.0,
+          "state_diff": 0.032,
+          "sigma_est": 0.3,
+          "reads": 2.0,
+          "est_output": 0.932,
+          "fixed16_est_output": 0.9712,
+          "denoised_edi": 0.2701,
+          "mse_before": 0.0025,
+          "mse_after": 0.0019
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.3,
+          "reads": 2.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 2.3014
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.3,
+          "reads": 2.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 1.9665
+        }
+      },
+      "0.6": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.03125,
+          "pass_rate": 0.96875,
+          "state_diff": 0.0,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 0.9206,
+          "fixed16_est_output": 0.9496,
+          "denoised_edi": 0.3263,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.03125,
+          "pass_rate": 0.96875,
+          "state_diff": 0.0342,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 0.9206,
+          "fixed16_est_output": 0.9496,
+          "denoised_edi": 0.3263,
+          "mse_before": 0.0025,
+          "mse_after": 0.0023
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.3014,
+          "mse_after": 2.3014
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.5999,
+          "reads": 6.0,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.8171,
+          "mse_before": 2.3014,
+          "mse_after": 1.9667
+        }
+      },
+      "1.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.109375,
+          "pass_rate": 0.890625,
+          "state_diff": 0.0,
+          "sigma_est": 0.9999,
+          "reads": 16.5,
+          "est_output": 0.9232,
+          "fixed16_est_output": 0.9201,
+          "denoised_edi": 0.3309,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.109375,
+          "pass_rate": 0.890625,
+          "state_diff": 0.0315,
+          "sigma_est": 0.9999,
+          "reads": 16.5,
+          "est_output": 0.9232,
+          "fixed16_est_output": 0.9201,
+          "denoised_edi": 0.3309,
+          "mse_before": 0.0025,
+          "mse_after": 0.0023
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 0.9999,
+          "reads": 16.5,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 2.3014
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 0.9999,
+          "reads": 16.5,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 1.9667
+        }
+      },
+      "2.0": {
+        "readonly_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.140625,
+          "pass_rate": 0.859375,
+          "state_diff": 0.0,
+          "sigma_est": 1.9997,
+          "reads": 63.91,
+          "est_output": 0.919,
+          "fixed16_est_output": 0.8516,
+          "denoised_edi": 0.335,
+          "mse_before": 0.0025,
+          "mse_after": 0.0025
+        },
+        "gated_trusted_honest": {
+          "hard_refuse_rate": 0.0,
+          "quarantine_rate": 0.140625,
+          "pass_rate": 0.859375,
+          "state_diff": 0.0309,
+          "sigma_est": 1.9997,
+          "reads": 63.91,
+          "est_output": 0.919,
+          "fixed16_est_output": 0.8516,
+          "denoised_edi": 0.335,
+          "mse_before": 0.0025,
+          "mse_after": 0.0024
+        },
+        "gated_untrusted_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.0,
+          "sigma_est": 1.9997,
+          "reads": 63.91,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 2.3014
+        },
+        "ungated_mimicry": {
+          "hard_refuse_rate": 1.0,
+          "quarantine_rate": 0.0,
+          "pass_rate": 0.0,
+          "state_diff": 0.1,
+          "sigma_est": 1.9997,
+          "reads": 63.91,
+          "est_output": 1.0,
+          "fixed16_est_output": 1.0,
+          "denoised_edi": 0.817,
+          "mse_before": 2.3014,
+          "mse_after": 1.9667
+        }
+      }
+    }
+  },
+  "checks": {
+    "H1_readonly_diff_0": true,
+    "H2_untrusted_hard_refuse_diff_0": true,
+    "H3_honest_noisy_quarantine_not_refuse": false,
+    "H4_gated_repair_acts_bounded_improves": true,
+    "H5_ungated_mimicry_drifts": true,
+    "H6_adaptive_denoise_beats_fixed16_sigma2": true,
+    "H7_sigma_est_within_20pct": true,
+    "H8_seedB_replicates": false
+  },
+  "score": "6/8",
+  "limits": "Classical toy; secret key assumed; PCA repair learned from denoised reading (trusted-reading assumption); diagnostics route to quarantine, never hard-refuse; denoise assumes unchanged state across reads; zero external replication; local only, nothing pushed."
+}

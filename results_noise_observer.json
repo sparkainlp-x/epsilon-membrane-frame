@@ -1,0 +1,431 @@
+{
+  "prereg": "prereg_noise_observer.md",
+  "sigmas": [
+    0.0,
+    0.1,
+    0.3,
+    0.6,
+    1.0,
+    2.0
+  ],
+  "seed_sets": {
+    "A": 25124000,
+    "B": 25124100
+  },
+  "n_per_arm": 64,
+  "denoise_reads": 16,
+  "results": {
+    "A": {
+      "0.0": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.9838,
+          "est_pr": 3.1258,
+          "est_edi": 0.0074,
+          "denoised_est_output": 0.9838,
+          "denoised_est_pr": 3.1258,
+          "denoised_est_edi": 0.0074,
+          "state_diff": 0.0,
+          "reading_mse": 0.0
+        },
+        "leaky": {
+          "true_output": 0.9838,
+          "est_output": 0.9838,
+          "est_pr": 3.1258,
+          "est_edi": 0.0074,
+          "denoised_est_output": 0.9838,
+          "denoised_est_pr": 3.1258,
+          "denoised_est_edi": 0.0074,
+          "state_diff": 0.0
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.4998,
+          "est_pr": 0.0,
+          "est_edi": 0.4998,
+          "denoised_est_output": 0.9838,
+          "denoised_est_pr": 3.1258,
+          "denoised_est_edi": 0.0074,
+          "state_diff": 0.0
+        }
+      },
+      "0.1": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.9652,
+          "est_pr": 3.7254,
+          "est_edi": 0.0761,
+          "denoised_est_output": 0.982,
+          "denoised_est_pr": 3.1623,
+          "denoised_est_edi": 0.0113,
+          "state_diff": 0.0,
+          "reading_mse": 0.01
+        },
+        "leaky": {
+          "true_output": 0.9652,
+          "est_output": 0.9526,
+          "est_pr": 4.353,
+          "est_edi": 0.1395,
+          "denoised_est_output": 0.9814,
+          "denoised_est_pr": 3.1623,
+          "denoised_est_edi": 0.0108,
+          "state_diff": 0.07986848571204908
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.498,
+          "est_pr": 30.0745,
+          "est_edi": 0.3175,
+          "denoised_est_output": 0.982,
+          "denoised_est_pr": 3.1623,
+          "denoised_est_edi": 0.0113,
+          "state_diff": 0.0
+        }
+      },
+      "0.3": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.9063,
+          "est_pr": 9.1319,
+          "est_edi": 0.4136,
+          "denoised_est_output": 0.9718,
+          "denoised_est_pr": 3.459,
+          "denoised_est_edi": 0.0459,
+          "state_diff": 0.0,
+          "reading_mse": 0.0902
+        },
+        "leaky": {
+          "true_output": 0.9063,
+          "est_output": 0.8729,
+          "est_pr": 14.7198,
+          "est_edi": 0.5358,
+          "denoised_est_output": 0.9711,
+          "denoised_est_pr": 3.4593,
+          "denoised_est_edi": 0.0452,
+          "state_diff": 0.2396054571361472
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.498,
+          "est_pr": 30.0745,
+          "est_edi": 0.3175,
+          "denoised_est_output": 0.9718,
+          "denoised_est_pr": 3.459,
+          "denoised_est_edi": 0.0459,
+          "state_diff": 0.0
+        }
+      },
+      "0.6": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.8279,
+          "est_pr": 21.7848,
+          "est_edi": 0.5869,
+          "denoised_est_output": 0.9509,
+          "denoised_est_pr": 4.5149,
+          "denoised_est_edi": 0.1553,
+          "state_diff": 0.0,
+          "reading_mse": 0.361
+        },
+        "leaky": {
+          "true_output": 0.8279,
+          "est_output": 0.7754,
+          "est_pr": 26.8869,
+          "est_edi": 0.5757,
+          "denoised_est_output": 0.9511,
+          "denoised_est_pr": 4.516,
+          "denoised_est_edi": 0.1557,
+          "state_diff": 0.4792109142722944
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.498,
+          "est_pr": 30.0745,
+          "est_edi": 0.3175,
+          "denoised_est_output": 0.9509,
+          "denoised_est_pr": 4.5149,
+          "denoised_est_edi": 0.1553,
+          "state_diff": 0.0
+        }
+      },
+      "1.0": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.7495,
+          "est_pr": 28.2185,
+          "est_edi": 0.5584,
+          "denoised_est_output": 0.9228,
+          "denoised_est_pr": 7.2185,
+          "denoised_est_edi": 0.3379,
+          "state_diff": 0.0,
+          "reading_mse": 1.0027
+        },
+        "leaky": {
+          "true_output": 0.7495,
+          "est_output": 0.6946,
+          "est_pr": 29.5638,
+          "est_edi": 0.5114,
+          "denoised_est_output": 0.9218,
+          "denoised_est_pr": 7.2225,
+          "denoised_est_edi": 0.3371,
+          "state_diff": 0.7986848571204906
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.498,
+          "est_pr": 30.0745,
+          "est_edi": 0.3175,
+          "denoised_est_output": 0.9228,
+          "denoised_est_pr": 7.2185,
+          "denoised_est_edi": 0.3379,
+          "state_diff": 0.0
+        }
+      },
+      "2.0": {
+        "readonly": {
+          "true_output": 0.9838,
+          "est_output": 0.6477,
+          "est_pr": 29.9328,
+          "est_edi": 0.4665,
+          "denoised_est_output": 0.8543,
+          "denoised_est_pr": 18.05,
+          "denoised_est_edi": 0.5706,
+          "state_diff": 0.0,
+          "reading_mse": 4.0109
+        },
+        "leaky": {
+          "true_output": 0.6477,
+          "est_output": 0.6043,
+          "est_pr": 30.0599,
+          "est_edi": 0.4238,
+          "denoised_est_output": 0.8548,
+          "denoised_est_pr": 18.0656,
+          "denoised_est_edi": 0.5712,
+          "state_diff": 1.5973697142409813
+        },
+        "sham": {
+          "true_output": 0.9838,
+          "est_output": 0.498,
+          "est_pr": 30.0745,
+          "est_edi": 0.3175,
+          "denoised_est_output": 0.8543,
+          "denoised_est_pr": 18.05,
+          "denoised_est_edi": 0.5706,
+          "state_diff": 0.0
+        }
+      }
+    },
+    "B": {
+      "0.0": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.9846,
+          "est_pr": 3.1257,
+          "est_edi": 0.0084,
+          "denoised_est_output": 0.9846,
+          "denoised_est_pr": 3.1257,
+          "denoised_est_edi": 0.0084,
+          "state_diff": 0.0,
+          "reading_mse": 0.0
+        },
+        "leaky": {
+          "true_output": 0.9846,
+          "est_output": 0.9846,
+          "est_pr": 3.1257,
+          "est_edi": 0.0084,
+          "denoised_est_output": 0.9846,
+          "denoised_est_pr": 3.1257,
+          "denoised_est_edi": 0.0084,
+          "state_diff": 0.0
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4958,
+          "est_pr": 0.0,
+          "est_edi": 0.4958,
+          "denoised_est_output": 0.9846,
+          "denoised_est_pr": 3.1257,
+          "denoised_est_edi": 0.0084,
+          "state_diff": 0.0
+        }
+      },
+      "0.1": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.9642,
+          "est_pr": 3.7281,
+          "est_edi": 0.0756,
+          "denoised_est_output": 0.9836,
+          "denoised_est_pr": 3.1623,
+          "denoised_est_edi": 0.0132,
+          "state_diff": 0.0,
+          "reading_mse": 0.01
+        },
+        "leaky": {
+          "true_output": 0.9642,
+          "est_output": 0.9525,
+          "est_pr": 4.3635,
+          "est_edi": 0.1408,
+          "denoised_est_output": 0.9832,
+          "denoised_est_pr": 3.1624,
+          "denoised_est_edi": 0.0128,
+          "state_diff": 0.07976143083144088
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4969,
+          "est_pr": 30.0788,
+          "est_edi": 0.3165,
+          "denoised_est_output": 0.9836,
+          "denoised_est_pr": 3.1623,
+          "denoised_est_edi": 0.0132,
+          "state_diff": 0.0
+        }
+      },
+      "0.3": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.9049,
+          "est_pr": 9.1445,
+          "est_edi": 0.413,
+          "denoised_est_output": 0.9726,
+          "denoised_est_pr": 3.4605,
+          "denoised_est_edi": 0.0471,
+          "state_diff": 0.0,
+          "reading_mse": 0.09
+        },
+        "leaky": {
+          "true_output": 0.9049,
+          "est_output": 0.8696,
+          "est_pr": 14.7813,
+          "est_edi": 0.5339,
+          "denoised_est_output": 0.9723,
+          "denoised_est_pr": 3.4607,
+          "denoised_est_edi": 0.0469,
+          "state_diff": 0.23928429249432262
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4969,
+          "est_pr": 30.0788,
+          "est_edi": 0.3165,
+          "denoised_est_output": 0.9726,
+          "denoised_est_pr": 3.4605,
+          "denoised_est_edi": 0.0471,
+          "state_diff": 0.0
+        }
+      },
+      "0.6": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.8259,
+          "est_pr": 21.7887,
+          "est_edi": 0.5852,
+          "denoised_est_output": 0.9519,
+          "denoised_est_pr": 4.523,
+          "denoised_est_edi": 0.1574,
+          "state_diff": 0.0,
+          "reading_mse": 0.3599
+        },
+        "leaky": {
+          "true_output": 0.8259,
+          "est_output": 0.7728,
+          "est_pr": 26.8901,
+          "est_edi": 0.5732,
+          "denoised_est_output": 0.9525,
+          "denoised_est_pr": 4.5238,
+          "denoised_est_edi": 0.1581,
+          "state_diff": 0.4785685849886452
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4969,
+          "est_pr": 30.0788,
+          "est_edi": 0.3165,
+          "denoised_est_output": 0.9519,
+          "denoised_est_pr": 4.523,
+          "denoised_est_edi": 0.1574,
+          "state_diff": 0.0
+        }
+      },
+      "1.0": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.7485,
+          "est_pr": 28.2177,
+          "est_edi": 0.5575,
+          "denoised_est_output": 0.9242,
+          "denoised_est_pr": 7.2464,
+          "denoised_est_edi": 0.3411,
+          "state_diff": 0.0,
+          "reading_mse": 0.9997
+        },
+        "leaky": {
+          "true_output": 0.7485,
+          "est_output": 0.6921,
+          "est_pr": 29.529,
+          "est_edi": 0.5087,
+          "denoised_est_output": 0.9238,
+          "denoised_est_pr": 7.25,
+          "denoised_est_edi": 0.3409,
+          "state_diff": 0.7976143083144086
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4969,
+          "est_pr": 30.0788,
+          "est_edi": 0.3165,
+          "denoised_est_output": 0.9242,
+          "denoised_est_pr": 7.2464,
+          "denoised_est_edi": 0.3411,
+          "state_diff": 0.0
+        }
+      },
+      "2.0": {
+        "readonly": {
+          "true_output": 0.9846,
+          "est_output": 0.6469,
+          "est_pr": 29.9355,
+          "est_edi": 0.4657,
+          "denoised_est_output": 0.8552,
+          "denoised_est_pr": 18.1375,
+          "denoised_est_edi": 0.5728,
+          "state_diff": 0.0,
+          "reading_mse": 3.999
+        },
+        "leaky": {
+          "true_output": 0.6469,
+          "est_output": 0.6051,
+          "est_pr": 30.0151,
+          "est_edi": 0.4244,
+          "denoised_est_output": 0.8574,
+          "denoised_est_pr": 18.1563,
+          "denoised_est_edi": 0.5752,
+          "state_diff": 1.5952286166288172
+        },
+        "sham": {
+          "true_output": 0.9846,
+          "est_output": 0.4969,
+          "est_pr": 30.0788,
+          "est_edi": 0.3165,
+          "denoised_est_output": 0.8552,
+          "denoised_est_pr": 18.1375,
+          "denoised_est_edi": 0.5728,
+          "state_diff": 0.0
+        }
+      }
+    }
+  },
+  "checks": {
+    "H1_readonly_diff_exactly_0": true,
+    "H2_true_output_identical_across_sigma": true,
+    "H3_est_output_degrades_0.05": true,
+    "H4_denoised_recovers_0.05": true,
+    "H5_leaky_detectable": true,
+    "H6_sham_chance": true,
+    "H7_reading_mse_sigma2": true,
+    "H8_est_edi_inflates_0.10": true
+  },
+  "score": "8/8",
+  "limits": "Read-only diff 0.0 by construction (separate RNG, no write path); leaky control proves the test can fail. Denoise assumes 16 independent readings of an unchanged state. EDI/PR diagnostics only, never gates (v0.2.0 K1/K2). Classical toy; zero external replication; local only."
+}
