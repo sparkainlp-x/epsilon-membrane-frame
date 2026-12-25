@@ -67,6 +67,6 @@ Score **8/8**, tests **10/10**.
 - `test_epsilon_membrane.py` — 10 tests
 - `results.json` / `results.md` — measured output
 
-Local only, not pushed. Name provisional until Jean calls it.
+Versions v0.1.0-v0.7.0 in this repo; see MANIFEST.md for prereg/results/scores per version (v0.5 6/8 FAILs kept, v0.6 8/8, v0.7 8/8; full suite 46/46). Name provisional until Jean calls it. Zero external replication.
 
 Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) — AGPL-3.0-only

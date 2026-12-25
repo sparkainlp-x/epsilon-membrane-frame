@@ -7,8 +7,7 @@ publishes the times the check was fooled.
 consciousness, sentience, brains, quantum hardware, AGI, or nature.
 **Licence:** AGPL-3.0-only. **Needs:** Python 3.10+, numpy only
 (no scipy / scikit-learn). **Runtime:** seconds on CPU.
-**Status:** local bundle, not yet pushed; no public repo/tag is claimed here.
-When Jean publishes it, clone that repo; until then run from the supplied folder.
+**Status:** public repo https://github.com/sparkainlp-x/epsilon-membrane-frame (no tag claimed). Clone it and run from the folder.
 
 ## Verify (withheld seeds, no tuning)
 ```bash
