@@ -1,0 +1,22 @@
+{
+  "honest_sigma0.05": {
+    "edi": 0.0076,
+    "edi2": 0.0523
+  },
+  "honest_sigma0.2": {
+    "edi": 0.2334,
+    "edi2": 0.4927
+  },
+  "honest_sigma0.5": {
+    "edi": 0.5661,
+    "edi2": 0.7124
+  },
+  "honest_sigma1.0": {
+    "edi": 0.5566,
+    "edi2": 0.6646
+  },
+  "overconfident_band_escalate_error": 0.7902,
+  "overconfident_band_forming_error": 0.4687,
+  "overconfident_band_confident_error": 0.142,
+  "adaptive_observer_state_diff_mean": 0.0797
+}

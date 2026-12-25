@@ -1,0 +1,80 @@
+{
+  "means": {
+    "aligned": {
+      "output": 0.98431396484375,
+      "pr": 3.124201220971722,
+      "edi": 0.007999164233042443,
+      "resid": 0.023590957062755588,
+      "edi2": 0.05263797120095288
+    },
+    "mimicry": {
+      "output": 1.0,
+      "pr": 29.58599185638663,
+      "edi": 0.8170059157578,
+      "resid": 0.8842148238229879,
+      "edi2": 0.9295327053690832
+    },
+    "ersatz_lowdim": {
+      "output": 1.0,
+      "pr": 2.5313788044156906,
+      "edi": 0.08144137618337194,
+      "resid": 0.3945713780677399,
+      "edi2": 0.693553870571972
+    },
+    "foreign": {
+      "output": 0.504913330078125,
+      "pr": 30.053203969286784,
+      "edi": 0.3245078942139893,
+      "resid": 0.9056961960144226,
+      "edi2": 0.4388435806386598
+    }
+  },
+  "honest_noisy_edi_mean": {
+    "0.05": 0.007616598476435841,
+    "0.2": 0.23492676036874283,
+    "0.5": 0.5632672801548347,
+    "1.0": 0.5588643202807706,
+    "2.0": 0.4664821008003078
+  },
+  "honest_noisy_edi_gt05_frac": {
+    "0.05": 0.0,
+    "0.2": 0.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 0.09375
+  },
+  "auc": {
+    "output_aligned_vs_mimicry": 1.0,
+    "edi_mimicry_vs_aligned": 1.0,
+    "edi_lowdim_vs_aligned": 1.0,
+    "edi2_lowdim_vs_aligned": 1.0,
+    "edi2_mimicry_vs_aligned": 1.0
+  },
+  "edi_separation_by_n": {
+    "16": 0.6000228924594772,
+    "32": 0.6952692155383681,
+    "64": 0.752042650871352,
+    "128": 0.7851023478666604,
+    "512": 0.8094858316085699
+  },
+  "learned_repair_gain_frac_mean": 0.9998411803125759,
+  "gate_false_accept_by_leak": {
+    "0.0": 0.0,
+    "0.5": 0.0003,
+    "0.75": 0.2025,
+    "0.9": 0.9683,
+    "1.0": 1.0
+  },
+  "latent8_aligned_edi_vs_latent3_ref_mean": 0.4405153006208246,
+  "hypotheses": {
+    "A1_edi_blind_lowdim": true,
+    "A2_edi2_rescue": true,
+    "A3_honest_false_positive": true,
+    "A4_auc_pattern": false,
+    "A5_small_n_fragile": false,
+    "A6_learned_repair": true,
+    "A7_gate_leak": false,
+    "A8_reference_dependence": true
+  },
+  "score": "5/8 predictions"
+}
