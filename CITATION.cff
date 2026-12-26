@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Epsilon Membrane Frame"
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-François"
+    orcid: "https://orcid.org/0009-0000-9778-5374"
+    affiliation: "Spark AI NLP, Fredericton, New Brunswick, Canada"
+repository-code: "https://github.com/sparkainlp-x/epsilon-membrane-frame"
+version: "0.7.0"
+license: AGPL-3.0-only
+abstract: "A soap bubble with a smart door that checks who is really knocking: a friend who looks right but is built wrong inside does not get in. Classical toy simulation only; no claim about consciousness, sentience, brains, nature, or strong AI. Preregistered, tests included, honest limits documented. Zero external replication so far."
+keywords:
+  - "epsilon membrane"
+  - "classical toy"
+  - "preregistered"
+  - "negative results"
